@@ -31,7 +31,7 @@ How to Use this Wiki
 * Each section contains detailed information related to a specific aspect of the Symphony Portal project.
 * Follow the guides and instructions provided to effectively navigate and contribute to the project.
 Contribution Guidelines
-* Contributions to the project's wiki are welcome. Please follow the guidelines outlined in the [Contributing.md](https://github.com/mesumbinshaukat/EProject-Management-Portal/Contributing.md) file for adding or editing content.
+* Contributions to the project's wiki are welcome. Please follow the guidelines outlined in the [Contributing.md](https://github.com/mesumbinshaukat/EProject-Management-Portal/blob/main/CONTRIBUTING.md) file for adding or editing content.
 Feedback and Improvement
 * We encourage feedback and suggestions to enhance this wiki and improve the project's documentation. Feel free to open issues or submit pull requests for updates.
 Acknowledgments
